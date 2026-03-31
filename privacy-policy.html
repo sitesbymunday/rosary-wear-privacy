@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – Rosary for Wear OS</title>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cinzel:wght@400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream: #faf7f2;
+      --parchment: #f0ead8;
+      --gold: #b8973a;
+      --gold-light: #d4b05a;
+      --dark: #1a1610;
+      --text: #2e2820;
+      --muted: #7a6e5e;
+      --border: #ddd5c0;
+    }
+
+    body {
+      background-color: var(--cream);
+      color: var(--text);
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 18px;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* Decorative top bar */
+    .top-bar {
+      background: var(--dark);
+      height: 5px;
+      background: linear-gradient(90deg, var(--dark) 0%, var(--gold) 40%, var(--gold-light) 50%, var(--gold) 60%, var(--dark) 100%);
+    }
+
+    header {
+      background: var(--dark);
+      color: var(--cream);
+      text-align: center;
+      padding: 56px 24px 48px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(184,151,58,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 50%, rgba(184,151,58,0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .cross-icon {
+      font-size: 2rem;
+      color: var(--gold);
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+      opacity: 0.9;
+    }
+
+    header h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--cream);
+      margin-bottom: 8px;
+    }
+
+    header .subtitle {
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      color: var(--gold-light);
+      font-size: 1.1rem;
+      letter-spacing: 0.03em;
+    }
+
+    .ornament {
+      color: var(--gold);
+      font-size: 1.4rem;
+      margin-top: 20px;
+      letter-spacing: 0.3em;
+      opacity: 0.7;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 32px 80px;
+    }
+
+    .effective-date {
+      display: inline-block;
+      background: var(--parchment);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-style: italic;
+      padding: 6px 16px;
+      border-radius: 2px;
+      margin-bottom: 40px;
+      letter-spacing: 0.03em;
+    }
+
+    .intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      border-left: 3px solid var(--gold);
+      padding-left: 20px;
+      margin-bottom: 48px;
+      font-style: italic;
+    }
+
+    section {
+      margin-bottom: 44px;
+    }
+
+    section h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--dark);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    section h2::before {
+      content: '';
+      display: inline-block;
+      width: 18px;
+      height: 2px;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    section p {
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    section ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 12px;
+    }
+
+    section ul li {
+      padding-left: 24px;
+      position: relative;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    section ul li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-size: 0.6rem;
+      top: 7px;
+    }
+
+    a {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(184,151,58,0.3);
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    a:hover {
+      color: var(--gold-light);
+      border-bottom-color: var(--gold-light);
+    }
+
+    .highlight-box {
+      background: var(--parchment);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 20px 24px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      background: var(--dark);
+      color: var(--cream);
+      border-radius: 4px;
+      padding: 24px 28px;
+      margin-top: 16px;
+    }
+
+    .contact-box p {
+      color: var(--cream);
+      opacity: 0.85;
+      margin-bottom: 8px;
+    }
+
+    .contact-box a {
+      color: var(--gold-light);
+      border-bottom-color: rgba(212,176,90,0.3);
+    }
+
+    .contact-box a:hover {
+      color: #e8c87a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px 40px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+
+    footer .ornament {
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 600px) {
+      main { padding: 40px 20px 60px; }
+      header { padding: 40px 20px 36px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar"></div>
+
+  <header>
+    <div class="cross-icon">✝</div>
+    <h1>Rosary for Wear OS</h1>
+    <p class="subtitle">Privacy Policy</p>
+    <div class="ornament">· · ·</div>
+  </header>
+
+  <main>
+    <span class="effective-date">Effective Date: March 30, 2025</span>
+
+    <p class="intro">
+      Your privacy matters. This policy explains what information the Rosary for Wear OS application
+      does and does not collect, and how we handle your data.
+    </p>
+
+    <!-- 1. Overview -->
+    <section>
+      <h2>Overview</h2>
+      <p>
+        Rosary for Wear OS is a spiritual companion application designed for Wear OS smartwatches.
+        We are committed to protecting your privacy and being transparent about our practices.
+      </p>
+      <div class="highlight-box">
+        <p><strong>In short:</strong> We do not collect, store, share, or sell any personal information.
+        The app functions entirely on your device.</p>
+      </div>
+    </section>
+
+    <!-- 2. Data Collection -->
+    <section>
+      <h2>Information We Collect</h2>
+      <p>
+        Rosary for Wear OS does <strong>not</strong> collect any personal information. Specifically, we do not collect:
+      </p>
+      <ul>
+        <li>Your name, email address, or any account information</li>
+        <li>Location data</li>
+        <li>Device identifiers or advertising IDs</li>
+        <li>Usage analytics or behavioral data</li>
+        <li>Health or fitness data from your wearable</li>
+        <li>Any financial or payment information</li>
+      </ul>
+    </section>
+
+    <!-- 3. How the App Works -->
+    <section>
+      <h2>How the App Works</h2>
+      <p>
+        All functionality of Rosary for Wear OS operates locally on your device. There is no
+        account creation required, no login, and no data transmitted to external servers.
+      </p>
+      <p>
+        Any preferences or progress you save (such as which mysteries you are praying) are stored
+        exclusively on your device and are never transmitted to us or any third party.
+      </p>
+    </section>
+
+    <!-- 4. Third Parties -->
+    <section>
+      <h2>Third-Party Services</h2>
+      <p>
+        This app does not integrate any third-party analytics, advertising networks, or tracking
+        SDKs. We do not share any data with third parties because we do not collect any data
+        in the first place.
+      </p>
+      <p>
+        The app is distributed through the Google Play Store. Google may collect certain
+        information as part of their platform in accordance with their own
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.
+      </p>
+    </section>
+
+    <!-- 5. Children's Privacy -->
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>
+        This application does not knowingly collect any information from anyone, including children
+        under the age of 13. Since no data is collected at all, this app is safe for users of all ages.
+      </p>
+    </section>
+
+    <!-- 6. Changes -->
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be reflected on this
+        page with a revised effective date. We encourage you to review this policy periodically.
+        Continued use of the application after any changes constitutes your acceptance of the
+        updated policy.
+      </p>
+    </section>
+
+    <!-- 7. Contact -->
+    <section>
+      <h2>Contact Us</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy or the Rosary for Wear OS
+        application, please don't hesitate to reach out:
+      </p>
+      <div class="contact-box">
+        <p><strong>Sites by Munday</strong></p>
+        <p>Email: <a href="mailto:scott@sitesbymunday.com">scott@sitesbymunday.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="ornament">✝</div>
+    <p>Rosary for Wear OS &nbsp;·&nbsp; Privacy Policy &nbsp;·&nbsp; &copy; 2025 Sites by Munday</p>
+  </footer>
+
+</body>
+</html>
